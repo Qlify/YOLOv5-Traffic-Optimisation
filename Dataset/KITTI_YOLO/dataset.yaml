@@ -1,0 +1,9 @@
+# Relative to the YOLOv5 checkout root.
+path: ../Dataset/KITTI_YOLO
+train: images/train
+val: images/val
+nc: 3
+names:
+  0: Car
+  1: Pedestrian
+  2: Cyclist

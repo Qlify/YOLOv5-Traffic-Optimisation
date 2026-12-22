@@ -1,0 +1,21 @@
+# Do not commit raw data, environment, vendor source or model artifacts.
+/Dataset/KITTI/
+/Dataset/KITTI_YOLO/images/
+/Dataset/KITTI_YOLO/labels/
+/yolov5/
+venv/
+.venv/
+__pycache__/
+Outputs/
+outputs/
+*.pt
+*.pth
+*.onnx
+*.xml
+*.bin
+*.cache
+*.zip
+*.pdf
+*.docx
+.env
+.env.*

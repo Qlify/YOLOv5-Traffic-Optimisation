@@ -1,0 +1,16 @@
+{
+  "configuration": "20% structured pruning plus INT8 quantization",
+  "method": "NNCF post-training static quantization",
+  "preset": "PERFORMANCE",
+  "calibration_samples": 300,
+  "random_seed": 42,
+  "image_size": 640,
+  "openvino_version": "2026.2.1-21919-ede283a88e3-releases/2026/2",
+  "nncf_version": "3.2.0",
+  "output_shape": [
+    1,
+    25200,
+    8
+  ],
+  "artifact_size_mib": 4.893712997436523
+}

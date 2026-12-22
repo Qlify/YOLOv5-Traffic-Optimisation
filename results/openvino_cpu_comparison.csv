@@ -1,0 +1,5 @@
+model,precision,recall,map_50,map_50_95,latency_ms_per_image,size_mib
+Baseline FP32,0.927,0.838,0.909,0.628,42.5,27.36
+Pruned FP32,0.911,0.834,0.903,0.624,29.9,16.76
+Baseline INT8,0.914,0.849,0.907,0.616,27.0,7.56
+Pruned + INT8,0.913,0.828,0.900,0.610,21.3,4.89
